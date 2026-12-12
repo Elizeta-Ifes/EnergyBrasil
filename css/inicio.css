@@ -1,4 +1,3 @@
-main { display: grid; }
 .capa { isolation: isolate; position: relative; display: grid; align-items: center; min-height: clamp(29rem, 40vw, 38rem); color: white; background: #122e30; }
 .foto-capa, .capa::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
 .foto-capa { object-fit: cover; object-position: 50% 48%; }
@@ -13,8 +12,47 @@ h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
   display: inline-flex; align-items: center; gap: 1.1rem; border-radius: .45rem; font-weight: 650; padding: .75rem 1.2rem;
 }
 .botao-localizacao span { font-size: 1.25rem; line-height: 1; }
+.atalhos {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding-block: clamp(1.5rem, 4vw, 3.5rem);
+}
+.atalhos a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem clamp(.9rem, 2vw, 2rem);
+  color: var(--tinta);
+  text-decoration: none;
+}
+.atalhos a + a { border-inline-start: 1px solid var(--linha); }
+.atalhos svg {
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+  color: var(--verde);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.atalhos strong { display: block; font-size: 1.15rem; letter-spacing: -.035em; }
+.atalhos small { display: block; margin-top: .25rem; line-height: 1.4; }
+.atalhos a:is(:hover, :focus-visible) { background: var(--nevoa); }
+.atalhos a:is(:hover, :focus-visible) strong { text-decoration: underline; }
+@media (max-width: 991.98px) {
+  .atalhos { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; }
+  .atalhos a { flex-direction: row; align-items: center; padding: 1rem .25rem; border-bottom: 1px solid var(--linha); }
+  .atalhos a + a { border-inline-start: 0; }
+}
+@media (max-width: 575.98px) {
+  .atalhos { grid-template-columns: 1fr; }
+}
 @media (max-width: 767.98px) {
-  .capa { min-height: 34rem; align-items: end; }
+  .capa h1 { font-size: clamp(2.75rem, 13vw, 3.6rem); }
+  .capa { min-height: 28rem; align-items: end; }
   .foto-capa { object-position: 72% 0; height: 81%; }
   .capa::after { background: linear-gradient(0deg, #122e30 19%, rgba(18, 46, 48, .94) 35%, rgba(18, 46, 48, .72) 49%, transparent 80%); }
   .capa-conteudo { padding-block: 2rem; }

@@ -6,7 +6,7 @@ Site estático dos pontos de recarga da EnergyBrasil. O site é servido diretame
 
 | Página | Entrada | Conteúdo |
 | --- | --- | --- |
-| Início | `index.html` | Capa do site e acesso à localização |
+| Início | `index.html` | Apresentação do eletroposto e atalhos com ícones para as cinco páginas internas |
 | Sobre | `sobre/index.html` | Apresentação da EnergyBrasil |
 | Preços | `precos/index.html` | Tarifas por faixa de horário e potência de recarga |
 | Localização | `localizacao/index.html` | Mapa do Eletroposto Joy Energy em Serra e rota pelo Google Maps |
