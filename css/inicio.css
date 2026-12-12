@@ -1,0 +1,21 @@
+main { display: grid; }
+.capa { isolation: isolate; position: relative; display: grid; align-items: center; min-height: clamp(29rem, 40vw, 38rem); color: white; background: #122e30; }
+.foto-capa, .capa::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.foto-capa { object-fit: cover; object-position: 50% 48%; }
+.capa::after { content: ""; background: linear-gradient(90deg, rgba(7, 30, 33, .97), rgba(7, 30, 33, .82) 29%, rgba(7, 30, 33, .15) 68%, transparent); }
+.capa-conteudo { padding-block: 4rem; }
+h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
+.capa p { max-width: 34ch; line-height: 1.6; font-size: 1.06rem; margin: 1.35rem 0 1.8rem; }
+.botao-localizacao {
+  --bs-btn-color: var(--tinta); --bs-btn-bg: var(--menta);
+  --bs-btn-hover-color: var(--tinta); --bs-btn-hover-bg: #d1ffe2;
+  --bs-btn-active-bg: #a0dfba; --bs-btn-active-color: var(--tinta);
+  display: inline-flex; align-items: center; gap: 1.1rem; border-radius: .45rem; font-weight: 650; padding: .75rem 1.2rem;
+}
+.botao-localizacao span { font-size: 1.25rem; line-height: 1; }
+@media (max-width: 767.98px) {
+  .capa { min-height: 34rem; align-items: end; }
+  .foto-capa { object-position: 72% 0; height: 81%; }
+  .capa::after { background: linear-gradient(0deg, #122e30 19%, rgba(18, 46, 48, .94) 35%, rgba(18, 46, 48, .72) 49%, transparent 80%); }
+  .capa-conteudo { padding-block: 2rem; }
+}

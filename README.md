@@ -1,1 +1,28 @@
 # EnergyBrasil
+
+Site estático dos pontos de recarga da EnergyBrasil. O site é servido diretamente da raiz do repositório, sem instalação de dependências ou compilação.
+
+## Estrutura
+
+| Página | Entrada | Conteúdo |
+| --- | --- | --- |
+| Início | `index.html` | Capa do site e acesso à localização |
+| Sobre | `sobre/index.html` | Apresentação da EnergyBrasil |
+| Preços | `precos/index.html` | Tarifas por faixa de horário e potência de recarga |
+| Localização | `localizacao/index.html` | Mapa do Eletroposto Joy Energy em Serra e rota pelo Google Maps |
+| Ao vivo | `ao-vivo/index.html` | Câmera 24h das vagas de recarga e acesso direto à transmissão no YouTube |
+| Dúvidas | `duvidas/index.html` | Perguntas e respostas expansíveis |
+
+Cada página tem suas próprias pastas `javascript/`, `css/` e `midia/`. A página inicial usa as pastas da raiz. As páginas internas também usam o Bootstrap, o estilo geral e a navegação disponíveis na raiz.
+
+## Personalizar as páginas
+
+Edite o conteúdo no `index.html` da página desejada e os estilos específicos no CSS da mesma pasta. A foto de capa fica em `midia/recarga.webp` e as cores globais em `css/site.css`.
+
+## Executar localmente
+
+Na raiz do repositório, execute `python3 -m http.server 8000 --bind 127.0.0.1` e abra <http://localhost:8000>.
+
+## Publicar no GitHub Pages
+
+Envie as alterações para a branch `main`. No repositório do GitHub, abra **Settings → Pages**. Em **Build and deployment**, selecione **Deploy from a branch**, escolha **main** e **/(root)** e salve. Após a publicação, o endereço do site aparece nessa mesma tela.

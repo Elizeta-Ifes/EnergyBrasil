@@ -1,0 +1,33 @@
+.mapa-posto {
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+  overflow: hidden;
+  border: 1px solid var(--linha);
+  border-radius: .8rem;
+  background: var(--nevoa);
+}
+
+.ficha-posto {
+  padding: clamp(1.5rem, 3.5vw, 3.5rem);
+  align-self: center;
+}
+
+.ficha-posto h2 {
+  max-width: 14ch;
+  font-size: clamp(1.75rem, 2.5vw, 2.8rem);
+}
+
+.ficha-posto address { line-height: 1.65; margin: 1rem 0 1.5rem; }
+
+.botao-rota {
+  --bs-btn-bg: var(--verde);
+  --bs-btn-color: white;
+  --bs-btn-hover-bg: var(--tinta);
+  --bs-btn-hover-color: white;
+  --bs-btn-active-bg: var(--tinta);
+  --bs-btn-active-color: white;
+  padding: .7rem 1.25rem;
+  font-weight: 600;
+}
+
+.link-mapa { display: block; width: fit-content; margin-top: 1rem; }
+.mapa { display: block; width: 100%; height: clamp(19rem, 40vw, 32rem); border: 0; }

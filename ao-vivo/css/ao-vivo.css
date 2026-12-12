@@ -1,0 +1,13 @@
+.transmissao .container { max-width: 68rem; }
+.transmissao p { max-width: 65ch; margin: .75rem 0 1.5rem; }
+.camera {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1rem;
+  border: 0;
+  border-radius: .5rem;
+  background: #000;
+}

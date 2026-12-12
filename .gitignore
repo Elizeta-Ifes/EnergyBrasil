@@ -1,0 +1,16 @@
+# Configurações locais
+.agents
+/.vscode/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Cache dos scripts Python
+__pycache__/
+*.pyc

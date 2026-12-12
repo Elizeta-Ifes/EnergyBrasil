@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a EnergyBrasil e encontre o ponto de recarga em Serra.">
+  <title>Início | EnergyBrasil</title>
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="stylesheet" href="./css/inicio.css">
+  <script defer src="./javascript/bootstrap.min.js"></script>
+  <script type="module" src="./javascript/navegacao.js"></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden-focusable" href="#conteudo">Pular para o conteúdo</a>
+  <header id="topo">
+    <nav class="navbar navbar-expand-md" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="./index.html" aria-label="EnergyBrasil, início">
+          <span class="simbolo" aria-hidden="true"></span><span>Energy<span class="marca-leve">Brasil</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="./index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="./sobre/index.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="./precos/index.html">Preços</a></li>
+            <li class="nav-item"><a class="nav-link" href="./localizacao/index.html">Localização</a></li>
+            <li class="nav-item"><a class="nav-link" href="./ao-vivo/index.html">Ao vivo</a></li>
+            <li class="nav-item"><a class="nav-link" href="./duvidas/index.html">Dúvidas</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="conteudo">
+    <section class="capa" aria-labelledby="titulo-inicio">
+      <img class="foto-capa" src="./midia/recarga.webp" alt="" width="1700" height="1131" fetchpriority="high">
+      <div class="container capa-conteudo">
+        <h1 id="titulo-inicio">Pontos de<br>recarga</h1>
+        <p>Veja o endereço do Eletroposto Joy Energy em Serra e planeje sua próxima parada.</p>
+        <a class="btn botao-localizacao" href="./localizacao/index.html">Ver localização <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container d-flex justify-content-between align-items-center gap-3">
+    <span class="marca-rodape">EnergyBrasil</span><a href="#topo">Voltar ao topo</a>
+  </div></footer>
+</body>
+</html>

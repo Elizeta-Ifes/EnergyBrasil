@@ -1,0 +1,4 @@
+details { border-block-start: 1px solid var(--linha); }
+details:last-child { border-block-end: 1px solid var(--linha); }
+summary { padding-block: 1.15rem; font-weight: 600; }
+details p { max-width: 55ch; line-height: 1.6; }

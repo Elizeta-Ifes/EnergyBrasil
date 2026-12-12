@@ -1,0 +1,33 @@
+.resumo {
+  margin: 1rem 0 clamp(2rem, 4vw, 3rem);
+  font-size: 1.1rem;
+}
+
+.tarifas {
+  width: 100%;
+  max-width: 64rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tarifas caption {
+  caption-side: top;
+  padding: 0 0 .8rem;
+  color: var(--tinta);
+  font-weight: 600;
+}
+
+.tarifas th,
+.tarifas td {
+  padding: clamp(.9rem, 2.3vw, 1.65rem) clamp(.3rem, 2vw, 1.5rem);
+  text-align: right;
+}
+
+.tarifas th:first-child { text-align: left; }
+.tarifas thead { background: var(--tinta); color: white; }
+.tarifas tbody tr { border-bottom: 1px solid var(--linha); }
+.tarifas tbody tr:nth-child(odd) { background: var(--nevoa); }
+.tarifas td { white-space: nowrap; }
+
+@media (max-width: 575.98px) {
+  .tarifas { font-size: .9rem; }
+}
