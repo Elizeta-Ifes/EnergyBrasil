@@ -1,13 +1,13 @@
-# EnergyBrasil
+# Joy Energy
 
-Site estático dos pontos de recarga da EnergyBrasil. O site é servido diretamente da raiz do repositório, sem instalação de dependências ou compilação.
+Site estático dos pontos de recarga da Joy Energy. O site é servido diretamente da raiz do repositório, sem instalação de dependências ou compilação.
 
 ## Estrutura
 
 | Página | Entrada | Conteúdo |
 | --- | --- | --- |
 | Início | `index.html` | Apresentação do eletroposto e atalhos com ícones para as seis páginas internas |
-| Sobre | `sobre/index.html` | Apresentação da EnergyBrasil |
+| Sobre | `sobre/index.html` | Apresentação da Joy Energy |
 | Preços | `precos/index.html` | Tarifas por faixa de horário e potência de recarga |
 | Localização | `localizacao/index.html` | Mapa do Eletroposto Joy Energy em Serra e rota pelo Google Maps |
 | Ao vivo | `ao-vivo/index.html` | Câmera 24h das vagas de recarga e acesso direto à transmissão no YouTube |
