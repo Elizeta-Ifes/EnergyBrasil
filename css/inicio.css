@@ -1,74 +1,128 @@
-.capa { isolation: isolate; position: relative; display: grid; align-items: center; min-height: clamp(29rem, 40vw, 38rem); color: white; background: #122e30; }
-.foto-capa, .capa::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
-.foto-capa { object-fit: cover; object-position: 50% 48%; }
-.capa::after { content: ""; background: linear-gradient(90deg, rgba(7, 30, 33, .97), rgba(7, 30, 33, .82) 29%, rgba(7, 30, 33, .15) 68%, transparent); }
-.capa-conteudo { padding-block: 4rem; }
-h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
-.capa p { max-width: 34ch; line-height: 1.6; font-size: 1.06rem; margin: 1.35rem 0 1.8rem; }
-.botao-localizacao {
-  --bs-btn-color: var(--tinta); --bs-btn-bg: var(--menta);
-  --bs-btn-hover-color: var(--tinta); --bs-btn-hover-bg: #d1ffe2;
-  --bs-btn-active-bg: #a0dfba; --bs-btn-active-color: var(--tinta);
-  display: inline-flex; align-items: center; gap: 1.1rem; border-radius: .45rem; font-weight: 650; padding: .75rem 1.2rem;
+/* O contorno da marca enquadra a foto sem escurecer o conector. */
+.capa {
+  isolation: isolate;
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: clamp(27rem, min(37.5vw, 60vh), 38rem);
+  color: white;
+  background: var(--azul);
 }
-.botao-localizacao span { font-size: 1.25rem; line-height: 1; }
+.foto-capa, .capa::before {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  z-index: -1;
+}
+.foto-capa { right: 0; width: 67%; object-fit: cover; object-position: 65% 44%; }
+.capa::before {
+  content: "";
+  left: 0;
+  width: 62.5%;
+  background: url("../midia/curva-joy.svg") left center / 100% 100% no-repeat;
+  z-index: 0;
+}
+.capa-conteudo { position: relative; padding-block: clamp(2rem, 5vh, 3.75rem); }
+.capa h1 {
+  color: inherit;
+  font-size: clamp(3.3rem, 5.9vw, 5.75rem);
+  font-weight: 650;
+  letter-spacing: -.045em;
+  line-height: 1.06;
+}
+.capa p {
+  margin: 1.35rem 0 1.9rem;
+  font-size: clamp(1.125rem, 1.5vw, 1.35rem);
+  line-height: 1.5;
+}
+.botao-localizacao {
+  --bs-btn-padding-x: 1.65rem;
+  --bs-btn-padding-y: .95rem;
+  --cor-detalhe: currentColor;
+}
 .atalhos {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  padding-block: clamp(1.5rem, 4vw, 3.5rem);
+  padding-block: clamp(2rem, min(3.65vw, 6vh), 4rem);
 }
 .atalhos a {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   gap: 1rem;
-  padding: 1rem clamp(.9rem, 2vw, 2rem);
-  color: var(--tinta);
+  padding: .6rem .8rem;
+  color: var(--azul);
+  text-align: center;
   text-decoration: none;
 }
-.atalhos a + a { border-inline-start: 1px solid var(--linha); }
+.atalhos a + a { border-left: 1px solid var(--linha); }
 .atalhos svg, .icone-secao {
   flex: none;
-  stroke: var(--verde);
+  stroke: var(--azul);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.atalhos strong { display: block; font-size: 1.15rem; letter-spacing: -.035em; }
-.atalhos small { display: block; margin-top: .25rem; line-height: 1.4; }
-.atalhos a:is(:hover, :focus-visible) { background: var(--nevoa); }
-.atalhos a:is(:hover, :focus-visible) strong { text-decoration: underline; }
-@media (min-width: 992px) and (max-width: 1199.98px) {
-  .atalhos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .atalhos a:nth-child(4) { border-inline-start: 0; }
+.detalhe { stroke: var(--cor-detalhe, var(--laranja-escuro)); }
+.atalhos svg { width: 2.4rem; height: 2.4rem; stroke-width: 1.5; }
+.atalhos strong {
+  display: block;
+  font: 620 clamp(1rem, 1.27vw, 1.15rem)/1.4 var(--titulo);
+  letter-spacing: -.035em;
 }
-@media (max-width: 991.98px) {
-  .atalhos { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; }
-  .atalhos a { flex-direction: row; align-items: center; padding: 1rem .25rem; border-bottom: 1px solid var(--linha); }
-  .atalhos a + a { border-inline-start: 0; }
+.atalhos small {
+  display: block;
+  max-width: 20ch;
+  color: var(--texto);
+  margin: .35rem auto 0;
+  font-size: .95rem;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.atalhos a:is(:hover, :focus-visible) { color: var(--azul-vivo); }
+.atalhos a:is(:hover, :focus-visible) svg { stroke: currentColor; }
+@media (prefers-reduced-motion: no-preference) {
+  .atalhos svg { transition: transform .2s ease, stroke .2s ease; }
+  .atalhos a:is(:hover, :focus-visible) svg { transform: translateY(-3px); }
+}
+@media (min-width: 992px) and (max-width: 1099.98px) {
+  .atalhos a { padding-inline: .45rem; }
+  .atalhos small { font-size: .9rem; }
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .atalhos { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 2rem; }
+  .atalhos a:nth-child(4) { border-left: 0; }
 }
 @media (min-width: 768px) {
   .secao-mobile { display: none; }
 }
 @media (max-width: 767.98px) {
-  .capa h1 { font-size: clamp(2.75rem, 13vw, 3.6rem); }
-  .capa { min-height: 28rem; align-items: end; }
-  .foto-capa { object-position: 72% 0; height: 81%; }
-  .capa::after { background: linear-gradient(0deg, #122e30 19%, rgba(18, 46, 48, .94) 35%, rgba(18, 46, 48, .72) 49%, transparent 80%); }
-  .capa-conteudo { padding-block: 2rem; }
-  .secao-mobile { padding-block: 2.25rem; }
+  .capa {
+    --altura-foto: clamp(15rem, 65vw, 21rem);
+    min-height: 0;
+    padding-top: var(--altura-foto);
+  }
+  .foto-capa { height: var(--altura-foto); width: 100%; object-position: 70% 40%; }
+  .capa::before {
+    width: 100%;
+    height: 6.5rem;
+    top: calc(var(--altura-foto) - 6.4rem);
+    background-image: url("../midia/curva-joy-mobile.svg");
+  }
+  .capa-conteudo { padding-block: .25rem 2.35rem; }
+  .capa h1 { font-size: clamp(2.7rem, 12vw, 3.75rem); }
+  .capa p { font-size: 1.08rem; margin: 1rem 0 1.35rem; }
+  .botao-localizacao { --bs-btn-padding-y: .8rem; }
   .secao-mobile + .secao-mobile { border-top: 1px solid var(--linha); }
   .secao-mobile h2 {
     display: flex;
     align-items: center;
-    gap: .65rem;
-    margin-bottom: 1rem;
-    font-size: clamp(1.65rem, 5vw, 2rem);
-    font-weight: 650;
+    gap: .7rem;
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.45rem, 6.4vw, 1.95rem);
   }
-  .secao-mobile h3 { font-size: 1.25rem; font-weight: 620; }
-  .servicos { display: grid; gap: 1.25rem; margin-block: 1.5rem; }
-  .servicos ul { padding-left: 1.2rem; }
-  .servicos :is(ul, p) { margin-bottom: 0; }
-  .servicos li::marker { color: var(--verde); }
-  #duvidas h3 { margin-top: 1.5rem; }
+  .icone-secao { width: 1.1em; height: 1.1em; }
+  .servicos { display: grid; gap: 1.5rem; margin-block: 1.5rem; }
+  .servicos ul { padding-left: 1.2rem; margin-bottom: 0; }
+  #duvidas h3 { margin-top: 1.5rem; line-height: 1.35; }
+  #duvidas p:last-child { margin-bottom: 0; }
 }

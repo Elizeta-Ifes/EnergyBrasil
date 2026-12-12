@@ -6,6 +6,9 @@
   <meta name="description" content="Consulte as tarifas de recarga por horário e potência e as opções de bebidas e lanches no Eletroposto Joy Energy em Serra.">
   <link rel="alternate" media="(max-width: 767.98px)" href="../index.html#precos">
   <title>Preços | Joy Energy</title>
+  <meta name="theme-color" content="#020868">
+  <link rel="icon" href="../midia/joy-icone.png" type="image/png">
+  <link rel="preload" href="../midia/fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/site.css">
   <link rel="stylesheet" href="./css/precos.css">
@@ -18,28 +21,33 @@
     <nav class="navbar navbar-expand-md" aria-label="Navegação principal">
       <div class="container">
         <a class="navbar-brand marca" href="../index.html" aria-label="Joy Energy, início">
-          <span class="simbolo" aria-hidden="true"></span><span>Joy <span class="marca-leve">Energy</span></span>
+          <img src="../midia/joy-energy.png" alt="" width="507" height="236">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
                 aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <div class="collapse navbar-collapse justify-content-center" id="menu">
           <ul class="navbar-nav">
             <li class="nav-item"><a class="nav-link" href="../index.html">Início</a></li>
             <li class="nav-item"><a class="nav-link" href="../sobre/index.html">Sobre</a></li>
             <li class="nav-item"><a class="nav-link active" aria-current="page" href="../precos/index.html">Preços</a></li>
             <li class="nav-item"><a class="nav-link" href="../localizacao/index.html">Localização</a></li>
             <li class="nav-item"><a class="nav-link" href="../ao-vivo/index.html">Ao vivo</a></li>
-            <li class="nav-item"><a class="nav-link" href="../app/index.html">App</a></li>
             <li class="nav-item"><a class="nav-link" href="../duvidas/index.html">Dúvidas</a></li>
           </ul>
         </div>
+        <a class="app-menu" href="../app/index.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="5.5" y="2" width="13" height="20" rx="2.5"/><path d="M10 18.5h4"/>
+          </svg>
+          App Joy Energy +
+        </a>
       </div>
     </nav>
   </header>
   <main id="conteudo">
-    <section class="secao" aria-labelledby="titulo-precos">
+    <section class="secao precos" aria-labelledby="titulo-precos">
       <div class="container">
         <h1 id="titulo-precos">Preços de recarga</h1>
         <p class="resumo">São seis vagas de recarga, duas para cada potência.</p>
@@ -113,7 +121,7 @@
     </section>
   </main>
   <footer><div class="container d-flex justify-content-between align-items-center gap-3">
-    <span class="marca-rodape">Joy Energy</span><a href="../index.html">Voltar ao início</a>
+    <span class="marca-rodape">Joy Energy <span>Serra, ES</span></span><a href="../index.html">Voltar ao início</a>
   </div></footer>
 </body>
 </html>

@@ -1,33 +1,62 @@
+.precos .container { max-width: 69rem; }
 .resumo {
-  margin: 1rem 0 clamp(2rem, 4vw, 3rem);
-  font-size: 1.1rem;
+  margin: .75rem 0 clamp(1.5rem, 3.5vw, 2.75rem);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: var(--texto);
+  text-wrap: balance;
 }
 
 .tarifas {
   width: 100%;
-  max-width: 64rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  line-height: 1.35;
+  color: var(--tinta);
+  font-size: clamp(.875rem, 4vw, 1rem);
   font-variant-numeric: tabular-nums;
 }
 
 .tarifas caption {
   caption-side: top;
-  padding: 0 0 .8rem;
-  color: var(--tinta);
+  padding: 0 0 .85rem;
+  color: var(--azul);
+  font-family: var(--titulo);
+  font-size: clamp(1rem, 1.7vw, 1.25rem);
   font-weight: 600;
+  letter-spacing: -.025em;
 }
 
 .tarifas th,
 .tarifas td {
-  padding: clamp(.9rem, 2.3vw, 1.65rem) clamp(.3rem, 2vw, 1.5rem);
+  padding: clamp(.85rem, 1.65vw, 1.25rem) clamp(.5rem, 2vw, 1.5rem);
   text-align: right;
 }
 
+.tarifas th { font-weight: 600; }
 .tarifas th:first-child { text-align: left; }
-.tarifas thead { background: var(--tinta); color: white; }
-.tarifas tbody tr { border-bottom: 1px solid var(--linha); }
-.tarifas tbody tr:nth-child(odd) { background: var(--nevoa); }
-.tarifas td { white-space: nowrap; }
+.tarifas thead th { background: var(--azul); color: white; }
+.tarifas thead th:first-child { border-radius: .8rem 0 0; }
+.tarifas thead th:last-child { border-radius: 0 .8rem 0 0; }
+.tarifas tbody :is(th, td) { border-bottom: 1px solid var(--linha); }
+.tarifas tbody th { color: var(--azul); }
+.tarifas td { white-space: nowrap; font-weight: 500; }
 
-@media (max-width: 575.98px) {
-  .tarifas { font-size: .9rem; }
+.precos .col p { color: var(--azul); line-height: 1.35; }
+.precos ul { padding-left: 1.2rem; }
+
+@media (hover: hover) {
+  .tarifas tbody tr:hover { background: var(--nevoa); }
+}
+
+@media (min-width: 768px) {
+  .tarifas { table-layout: fixed; font-size: 1.125rem; }
+}
+@media (max-width: 767.98px) {
+  .precos ul { display: flex; flex-wrap: wrap; gap: .2rem 1.8rem; }
+}
+
+@media (max-width: 26rem) {
+  .tarifas :is(th, td) { padding-inline: .25rem; }
+  .tarifas th:first-child { padding-left: .5rem; }
+  .tarifas :is(th, td):last-child { padding-right: .5rem; }
 }

@@ -20,9 +20,13 @@ Em telas com menos de 768 px, a página inicial reúne localização, preços, t
 
 ## Personalizar as páginas
 
-Edite o conteúdo no `index.html` da página desejada e os estilos específicos no CSS da mesma pasta. A foto de capa fica em `midia/recarga.webp` e as cores globais em `css/site.css`.
+Edite o conteúdo no `index.html` da página desejada e os estilos específicos no CSS da mesma pasta. As cores, a tipografia, os botões e o cabeçalho ficam em `css/site.css`. A composição da capa e dos atalhos fica em `css/inicio.css`.
+
+A capa usa `midia/recarga.webp` e os recortes `midia/curva-joy.svg` e `midia/curva-joy-mobile.svg`. O [logotipo](https://joyenergy.com.br/wp-content/uploads/2025/02/NOVA-JOY-ENERGY-1.png) e o [ícone](https://joyenergy.com.br/wp-content/uploads/2025/02/cropped-Favicon_Joy-192x192.png) vieram do site da Joy Energy. As fontes Sora e Archivo e suas licenças estão em `midia/fontes/`.
 
 Ao alterar tarifas, serviços, endereço, transmissão, tutorial do app ou dúvidas, atualize também a seção correspondente no `index.html` da raiz para manter as duas versões em dia.
+
+Ao trocar a transmissão, use o mesmo ID no iframe e no link direto do YouTube. Mantenha `enablejsapi=1` no endereço incorporado. Quando o canal bloqueia a reprodução no site, `javascript/transmissao.js` exibe uma prévia com o link para assistir no YouTube.
 
 ## Executar localmente
 
