@@ -28,13 +28,8 @@ h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
 }
 .atalhos a + a { border-inline-start: 1px solid var(--linha); }
 .atalhos svg, .icone-secao {
-  width: 2rem;
-  height: 2rem;
   flex: none;
-  color: var(--verde);
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.6;
+  stroke: var(--verde);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -67,7 +62,6 @@ h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
     font-weight: 650;
   }
   .secao-mobile h3 { font-size: 1.25rem; font-weight: 620; }
-  .icone-secao { width: 1.65rem; height: 1.65rem; }
   .servicos { display: grid; gap: 1.25rem; margin-block: 1.5rem; }
   .servicos ul { padding-left: 1.2rem; }
   .servicos :is(ul, p) { margin-bottom: 0; }
