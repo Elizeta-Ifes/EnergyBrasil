@@ -7,11 +7,23 @@
   <title>Início | EnergyBrasil</title>
   <link rel="stylesheet" href="./css/bootstrap.min.css">
   <link rel="stylesheet" href="./css/site.css">
+  <link rel="stylesheet" href="./localizacao/css/localizacao.css" media="(max-width: 767.98px)">
+  <link rel="stylesheet" href="./precos/css/precos.css" media="(max-width: 767.98px)">
+  <link rel="stylesheet" href="./ao-vivo/css/ao-vivo.css" media="(max-width: 767.98px)">
   <link rel="stylesheet" href="./css/inicio.css">
   <script defer src="./javascript/bootstrap.min.js"></script>
   <script type="module" src="./javascript/navegacao.js"></script>
 </head>
 <body>
+  <svg class="position-absolute" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="icone-localizacao" viewBox="0 0 24 24"><path d="m2 5 6-2 8 3 6-2v15l-6 2-8-3-6 2zM8 3v15m8-12v15"/></symbol>
+      <symbol id="icone-precos" viewBox="0 0 24 24"><path d="M3 3h9l9 9a1.5 1.5 0 0 1 0 2l-7 7a1.5 1.5 0 0 1-2 0l-9-9z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
+      <symbol id="icone-ao-vivo" viewBox="0 0 24 24"><rect x="2" y="5" width="13" height="14" rx="2"/><path d="m15 10 7-4v12l-7-4z"/></symbol>
+      <symbol id="icone-sobre" viewBox="0 0 24 24"><rect x="4" y="2" width="11" height="19" rx="1.5"/><path d="M2 22h15M10 5 7.5 10h4L9 15m6-5h1a2 2 0 0 1 2 2v4a2 2 0 0 0 4 0V8l-3-3"/></symbol>
+      <symbol id="icone-duvidas" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.4-5a9 9 0 1 1 16.6-4.5Z"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-.9.7-1.7 1.1-1.7 2.4m0 2.8h.01"/></symbol>
+    </defs>
+  </svg>
   <a class="skip-link visually-hidden-focusable" href="#conteudo">Pular para o conteúdo</a>
   <header id="topo">
     <nav class="navbar navbar-expand-md" aria-label="Navegação principal">
@@ -19,11 +31,7 @@
         <a class="navbar-brand marca" href="./index.html" aria-label="EnergyBrasil, início">
           <span class="simbolo" aria-hidden="true"></span><span>Energy<span class="marca-leve">Brasil</span></span>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
-                aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <div class="navbar-collapse d-none d-md-flex justify-content-end" id="menu">
           <ul class="navbar-nav">
             <li class="nav-item"><a class="nav-link active" aria-current="page" href="./index.html">Início</a></li>
             <li class="nav-item"><a class="nav-link" href="./sobre/index.html">Sobre</a></li>
@@ -42,31 +50,169 @@
       <div class="container capa-conteudo">
         <h1 id="titulo-inicio">Eletroposto<br>Joy Energy</h1>
         <p>Recarga 24h para seu carro elétrico na BR-101, em Serra.</p>
-        <a class="btn botao-localizacao" href="./localizacao/index.html">Ver localização <span aria-hidden="true">↗</span></a>
+        <a class="btn botao-localizacao d-none d-md-inline-flex" href="./localizacao/index.html">Ver localização <span aria-hidden="true">↗</span></a>
+        <a class="btn botao-localizacao d-md-none" href="#localizacao">Ver localização <span aria-hidden="true">↓</span></a>
       </div>
     </section>
-    <nav class="atalhos container" aria-label="Atalhos do eletroposto">
-      <a href="./localizacao/index.html">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 5 6-2 8 3 6-2v15l-6 2-8-3-6 2zM8 3v15m8-12v15"/></svg>
+    <nav class="atalhos container d-none d-md-grid" aria-label="Atalhos do eletroposto">
+      <a href="./localizacao/index.html" data-secao="localizacao">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-localizacao"/></svg>
         <span><strong>Localização</strong><small>Mapa e rota até o posto</small></span>
       </a>
-      <a href="./precos/index.html">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h9l9 9a1.5 1.5 0 0 1 0 2l-7 7a1.5 1.5 0 0 1-2 0l-9-9z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg>
+      <a href="./precos/index.html" data-secao="precos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-precos"/></svg>
         <span><strong>Preços</strong><small>Tarifas por horário e potência</small></span>
       </a>
-      <a href="./ao-vivo/index.html">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="13" height="14" rx="2"/><path d="m15 10 7-4v12l-7-4z"/></svg>
+      <a href="./ao-vivo/index.html" data-secao="ao-vivo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-ao-vivo"/></svg>
         <span><strong>Ao vivo</strong><small>Câmera das vagas de recarga</small></span>
       </a>
-      <a href="./sobre/index.html">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="11" height="19" rx="1.5"/><path d="M2 22h15M10 5 7.5 10h4L9 15m6-5h1a2 2 0 0 1 2 2v4a2 2 0 0 0 4 0V8l-3-3"/></svg>
+      <a href="./sobre/index.html" data-secao="sobre">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-sobre"/></svg>
         <span><strong>Sobre o posto</strong><small>Estrutura e serviços</small></span>
       </a>
-      <a href="./duvidas/index.html">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.4-5a9 9 0 1 1 16.6-4.5Z"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-.9.7-1.7 1.1-1.7 2.4m0 2.8h.01"/></svg>
+      <a href="./duvidas/index.html" data-secao="duvidas">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-duvidas"/></svg>
         <span><strong>Dúvidas</strong><small>Perguntas frequentes</small></span>
       </a>
     </nav>
+    <section id="localizacao" class="secao secao-mobile localizacao" aria-labelledby="titulo-localizacao">
+      <div class="container">
+        <h2 id="titulo-localizacao">
+          <svg class="icone-secao" viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-localizacao"></use></svg>
+          Localização
+        </h2>
+        <div class="mapa-posto">
+          <iframe loading="lazy" class="mapa" title="Mapa do Eletroposto Joy Energy em Serra, Espírito Santo"
+                  src="https://www.google.com/maps?cid=14092242767768106248&amp;hl=pt-BR&amp;output=embed"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <div class="ficha-posto">
+            <div>
+              <h3>Eletroposto Joy Energy – Serra</h3>
+              <address>
+                BR-101, km 264<br>
+                Colina de Laranjeiras<br>
+                Serra – ES, 29167-177
+              </address>
+            </div>
+            <div>
+              <a class="btn botao-rota" href="https://www.google.com/maps/dir/?api=1&amp;destination=-20.1908021%2C-40.2680481&amp;destination_place_id=ChIJ-f68ZfEfuAARCLViJSK0kcM&amp;travelmode=driving">Como chegar</a>
+              <a class="link-mapa" href="https://maps.app.goo.gl/1AvUrFzXkHunLyqR7">Ver no Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="precos" class="secao secao-mobile" aria-labelledby="titulo-precos">
+      <div class="container">
+        <h2 id="titulo-precos">
+          <svg class="icone-secao" viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-precos"></use></svg>
+          Preços de recarga
+        </h2>
+        <p class="resumo">São seis vagas de recarga, duas para cada potência.</p>
+        <table class="tarifas">
+          <caption>Tarifas por horário e potência</caption>
+          <thead>
+            <tr>
+              <th scope="col">Horário</th>
+              <th scope="col">22 kW</th>
+              <th scope="col">60 kW</th>
+              <th scope="col">160 kW</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">01h às 06h</th>
+              <td>R$ 1,65</td>
+              <td>R$ 1,65</td>
+              <td>R$ 1,80</td>
+            </tr>
+            <tr>
+              <th scope="row">18h às 21h</th>
+              <td>R$ 2,80</td>
+              <td>R$ 2,80</td>
+              <td>R$ 2,80</td>
+            </tr>
+            <tr>
+              <th scope="row">Demais horários</th>
+              <td>R$ 1,85</td>
+              <td>R$ 1,85</td>
+              <td>R$ 2,00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="ao-vivo" class="secao secao-mobile transmissao" aria-labelledby="titulo-ao-vivo">
+      <div class="container">
+        <h2 id="titulo-ao-vivo">
+          <svg class="icone-secao" viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-ao-vivo"></use></svg>
+          Eletroposto ao vivo
+        </h2>
+        <p>Acompanhe 24h por dia o movimento nas vagas de recarga do Joy Energy em Serra.</p>
+        <iframe loading="lazy" class="camera" width="560" height="315"
+                src="https://www.youtube.com/embed/zQx8uCxgA88?si=-KPnDFRMc-PKlCi8"
+                title="Transmissão ao vivo das vagas de recarga do Joy Energy em Serra"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=zQx8uCxgA88">Assistir ao vivo no YouTube</a>
+      </div>
+    </section>
+    <section id="sobre" class="secao secao-mobile" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <h2 id="titulo-sobre">
+          <svg class="icone-secao" viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-sobre"></use></svg>
+          Sobre o posto
+        </h2>
+        <p>O eletroposto está aberto 24h. Enquanto seu carro recarrega, escolha um dos três cafés gratuitos e aproveite a sala com ar-condicionado.</p>
+        <div class="servicos">
+          <section class="col" aria-labelledby="titulo-carro">
+            <h3 id="titulo-carro">Para o seu carro</h3>
+            <ul>
+              <li><strong>Aspirador gratuito</strong></li>
+              <li>Calibragem de pneus</li>
+              <li>Lavagem de carro</li>
+            </ul>
+          </section>
+          <section class="col" aria-labelledby="titulo-sala">
+            <h3 id="titulo-sala">Sala de espera</h3>
+            <ul>
+              <li>Ar-condicionado</li>
+              <li>Tomada para seus aparelhos</li>
+              <li>Micro-ondas para aquecer sua refeição</li>
+              <li>Água filtrada</li>
+              <li>Televisão para assistir à vontade</li>
+            </ul>
+          </section>
+          <section class="col" aria-labelledby="titulo-lanches">
+            <h3 id="titulo-lanches">Café e lanches</h3>
+            <ul>
+              <li><strong>3 tipos de café gratuitos</strong></li>
+              <li>Cafés gourmet por <strong>R$ 4,00</strong></li>
+              <li>Salgados</li>
+              <li>Máquina de vendas</li>
+            </ul>
+          </section>
+          <section class="col" aria-labelledby="titulo-ducha">
+            <h3 id="titulo-ducha">Para trabalhadores</h3>
+            <p>Ducha disponível para tomar um banho durante a parada.</p>
+          </section>
+        </div>
+        <a href="#precos">Ver preços da recarga</a>
+      </div>
+    </section>
+    <section id="duvidas" class="secao secao-mobile" aria-labelledby="titulo-duvidas">
+      <div class="container">
+        <h2 id="titulo-duvidas">
+          <svg class="icone-secao" viewBox="0 0 24 24" aria-hidden="true"><use href="#icone-duvidas"></use></svg>
+          Dúvidas frequentes
+        </h2>
+        <h3>Onde encontro o endereço?</h3>
+        <p>O posto fica na BR-101, km 264, em Colina de Laranjeiras, Serra. Veja o mapa em <a href="#localizacao">Localização</a>.</p>
+        <h3>Como traço uma rota até lá?</h3>
+        <p>Em <a href="#localizacao">Localização</a>, selecione “Como chegar” para abrir o trajeto no Google Maps.</p>
+      </div>
+    </section>
   </main>
   <footer><div class="container d-flex justify-content-between align-items-center gap-3">
     <span class="marca-rodape">EnergyBrasil</span><a href="#topo">Voltar ao topo</a>

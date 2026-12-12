@@ -15,9 +15,13 @@ Site estático dos pontos de recarga da EnergyBrasil. O site é servido diretame
 
 Cada página tem suas próprias pastas `javascript/`, `css/` e `midia/`. A página inicial usa as pastas da raiz. As páginas internas também usam o Bootstrap, o estilo geral e a navegação disponíveis na raiz.
 
+Em telas com menos de 768 px, a página inicial reúne localização, preços, transmissão, serviços e dúvidas em uma única rolagem. Links para as páginas internas abrem a seção correspondente. A partir de 768 px, o site usa as páginas individuais.
+
 ## Personalizar as páginas
 
 Edite o conteúdo no `index.html` da página desejada e os estilos específicos no CSS da mesma pasta. A foto de capa fica em `midia/recarga.webp` e as cores globais em `css/site.css`.
+
+Ao alterar tarifas, serviços, endereço, transmissão ou dúvidas, atualize também a seção correspondente no `index.html` da raiz para manter as duas versões em dia.
 
 ## Executar localmente
 

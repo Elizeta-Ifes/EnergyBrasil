@@ -27,7 +27,7 @@ h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
   text-decoration: none;
 }
 .atalhos a + a { border-inline-start: 1px solid var(--linha); }
-.atalhos svg {
+.atalhos svg, .icone-secao {
   width: 2rem;
   height: 2rem;
   flex: none;
@@ -47,8 +47,8 @@ h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
   .atalhos a { flex-direction: row; align-items: center; padding: 1rem .25rem; border-bottom: 1px solid var(--linha); }
   .atalhos a + a { border-inline-start: 0; }
 }
-@media (max-width: 575.98px) {
-  .atalhos { grid-template-columns: 1fr; }
+@media (min-width: 768px) {
+  .secao-mobile { display: none; }
 }
 @media (max-width: 767.98px) {
   .capa h1 { font-size: clamp(2.75rem, 13vw, 3.6rem); }
@@ -56,4 +56,21 @@ h1 { font-size: clamp(3.6rem, 6.8vw, 6.4rem); font-weight: 650; margin: 0; }
   .foto-capa { object-position: 72% 0; height: 81%; }
   .capa::after { background: linear-gradient(0deg, #122e30 19%, rgba(18, 46, 48, .94) 35%, rgba(18, 46, 48, .72) 49%, transparent 80%); }
   .capa-conteudo { padding-block: 2rem; }
+  .secao-mobile { padding-block: 2.25rem; }
+  .secao-mobile + .secao-mobile { border-top: 1px solid var(--linha); }
+  .secao-mobile h2 {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    margin-bottom: 1rem;
+    font-size: clamp(1.65rem, 5vw, 2rem);
+    font-weight: 650;
+  }
+  .secao-mobile h3 { font-size: 1.25rem; font-weight: 620; }
+  .icone-secao { width: 1.65rem; height: 1.65rem; }
+  .servicos { display: grid; gap: 1.25rem; margin-block: 1.5rem; }
+  .servicos ul { padding-left: 1.2rem; }
+  .servicos :is(ul, p) { margin-bottom: 0; }
+  .servicos li::marker { color: var(--verde); }
+  #duvidas h3 { margin-top: 1.5rem; }
 }
