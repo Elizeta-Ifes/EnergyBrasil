@@ -108,6 +108,15 @@ header { position: relative; z-index: 2; background: white; box-shadow: 0 1px 0 
   text-decoration: none;
 }
 .app-menu:is(:hover, [aria-current]) { background: var(--azul-vivo); color: white; }
+.instagram {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-left: .5rem;
+  border-radius: 50%;
+}
+.instagram:hover { background: var(--nevoa); }
 .navbar-toggler {
   border: none;
   padding: .6rem;
@@ -178,7 +187,7 @@ footer {
   font-weight: 400;
 }
 footer a { display: inline-flex; align-items: center; gap: .65rem; font-weight: 550; text-decoration: none; }
-footer a::after {
+.voltar::after {
   content: "";
   width: .5rem;
   height: .5rem;
@@ -186,8 +195,8 @@ footer a::after {
   border-width: 2px 2px 0 0;
   transform: rotate(-45deg) translateY(2px);
 }
-footer a:not([href="#topo"]) { flex-direction: row-reverse; }
-footer a:not([href="#topo"])::after { transform: rotate(-135deg); }
+.voltar:not([href="#topo"]) { flex-direction: row-reverse; }
+.voltar:not([href="#topo"])::after { transform: rotate(-135deg); }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
   .navbar .container { --bs-gutter-x: 3rem; }
@@ -197,8 +206,9 @@ footer a:not([href="#topo"])::after { transform: rotate(-135deg); }
 @media (max-width: 767.98px) {
   .navbar { padding-block: .65rem; }
   .marca img { width: clamp(5.4rem, 26vw, 6.5rem); }
+  .instagram { margin-left: 0; }
   .navbar-toggler { order: 1; margin-right: -.55rem; }
-  .app-menu { margin-left: auto; margin-right: .55rem; padding: .65rem .8rem; gap: .3rem; }
+  .app-menu { margin-left: auto; padding: .65rem .8rem; gap: .3rem; }
   .navbar-collapse {
     position: absolute;
     inset: 100% 0 auto;
@@ -220,7 +230,12 @@ footer a:not([href="#topo"])::after { transform: rotate(-135deg); }
 @media (prefers-reduced-motion: no-preference) {
   .app-menu { transition: background-color .2s; }
 }
-@media (max-width: 359.98px) {
+@media (max-width: 389.98px) {
   .app-menu svg { display: none; }
-  .app-menu { font-size: .875em; }
+  .app-menu { font-size: .875em; padding-inline: .55rem; }
+  .marca img { width: 5rem; }
+}
+@media (min-width: 768px) and (max-width: 819.98px) {
+  .navbar-nav { column-gap: .2rem; }
+  .instagram { margin-left: 0; }
 }
