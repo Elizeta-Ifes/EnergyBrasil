@@ -6,22 +6,23 @@ Site estático dos pontos de recarga da EnergyBrasil. O site é servido diretame
 
 | Página | Entrada | Conteúdo |
 | --- | --- | --- |
-| Início | `index.html` | Apresentação do eletroposto e atalhos com ícones para as cinco páginas internas |
+| Início | `index.html` | Apresentação do eletroposto e atalhos com ícones para as seis páginas internas |
 | Sobre | `sobre/index.html` | Apresentação da EnergyBrasil |
 | Preços | `precos/index.html` | Tarifas por faixa de horário e potência de recarga |
 | Localização | `localizacao/index.html` | Mapa do Eletroposto Joy Energy em Serra e rota pelo Google Maps |
 | Ao vivo | `ao-vivo/index.html` | Câmera 24h das vagas de recarga e acesso direto à transmissão no YouTube |
+| App | `app/index.html` | Instalação do Joy Energy + no Android, primeiro acesso e primeira recarga, com imagens e QR Code da Play Store |
 | Dúvidas | `duvidas/index.html` | Perguntas e respostas expansíveis |
 
 Cada página tem suas próprias pastas `javascript/`, `css/` e `midia/`. A página inicial usa as pastas da raiz. As páginas internas também usam o Bootstrap, o estilo geral e a navegação disponíveis na raiz.
 
-Em telas com menos de 768 px, a página inicial reúne localização, preços, transmissão, serviços e dúvidas em uma única rolagem. Links para as páginas internas abrem a seção correspondente. A partir de 768 px, o site usa as páginas individuais.
+Em telas com menos de 768 px, a página inicial reúne localização, preços, transmissão, serviços, tutorial do app e dúvidas em uma única rolagem. Links para as páginas internas abrem a seção correspondente. A partir de 768 px, o site usa as páginas individuais.
 
 ## Personalizar as páginas
 
 Edite o conteúdo no `index.html` da página desejada e os estilos específicos no CSS da mesma pasta. A foto de capa fica em `midia/recarga.webp` e as cores globais em `css/site.css`.
 
-Ao alterar tarifas, serviços, endereço, transmissão ou dúvidas, atualize também a seção correspondente no `index.html` da raiz para manter as duas versões em dia.
+Ao alterar tarifas, serviços, endereço, transmissão, tutorial do app ou dúvidas, atualize também a seção correspondente no `index.html` da raiz para manter as duas versões em dia.
 
 ## Executar localmente
 

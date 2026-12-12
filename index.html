@@ -10,7 +10,8 @@
   <link rel="stylesheet" href="./localizacao/css/localizacao.css" media="(max-width: 767.98px)">
   <link rel="stylesheet" href="./precos/css/precos.css" media="(max-width: 767.98px)">
   <link rel="stylesheet" href="./ao-vivo/css/ao-vivo.css" media="(max-width: 767.98px)">
-  <link rel="stylesheet" href="./css/inicio.css?v=2">
+  <link rel="stylesheet" href="./app/css/app.css?v=2" media="(max-width: 767.98px)">
+  <link rel="stylesheet" href="./css/inicio.css?v=3">
   <script defer src="./javascript/bootstrap.min.js"></script>
   <script type="module" src="./javascript/navegacao.js"></script>
 </head>
@@ -21,6 +22,7 @@
       <symbol id="icone-precos" viewBox="0 0 24 24"><path d="M3 3h9l9 9a1.5 1.5 0 0 1 0 2l-7 7a1.5 1.5 0 0 1-2 0l-9-9z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
       <symbol id="icone-ao-vivo" viewBox="0 0 24 24"><rect x="2" y="5" width="13" height="14" rx="2"/><path d="m15 10 7-4v12l-7-4z"/></symbol>
       <symbol id="icone-sobre" viewBox="0 0 24 24"><rect x="4" y="2" width="11" height="19" rx="1.5"/><path d="M2 22h15M10 5 7.5 10h4L9 15m6-5h1a2 2 0 0 1 2 2v4a2 2 0 0 0 4 0V8l-3-3"/></symbol>
+      <symbol id="icone-app" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 6v8m-3-3 3 3 3-3m-4 7h2"/></symbol>
       <symbol id="icone-duvidas" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.4-5a9 9 0 1 1 16.6-4.5Z"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-.9.7-1.7 1.1-1.7 2.4m0 2.8h.01"/></symbol>
     </defs>
   </svg>
@@ -38,6 +40,7 @@
             <li class="nav-item"><a class="nav-link" href="./precos/index.html">Preços</a></li>
             <li class="nav-item"><a class="nav-link" href="./localizacao/index.html">Localização</a></li>
             <li class="nav-item"><a class="nav-link" href="./ao-vivo/index.html">Ao vivo</a></li>
+            <li class="nav-item"><a class="nav-link" href="./app/index.html">App</a></li>
             <li class="nav-item"><a class="nav-link" href="./duvidas/index.html">Dúvidas</a></li>
           </ul>
         </div>
@@ -70,6 +73,10 @@
       <a href="./sobre/index.html" data-secao="sobre">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-sobre"/></svg>
         <span><strong>Sobre o posto</strong><small>Estrutura e serviços</small></span>
+      </a>
+      <a href="./app/index.html" data-secao="app">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-app"/></svg>
+        <span><strong>Joy Energy +</strong><small>Instalação e primeira recarga</small></span>
       </a>
       <a href="./duvidas/index.html" data-secao="duvidas">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-duvidas"/></svg>
@@ -141,6 +148,10 @@
             </tr>
           </tbody>
         </table>
+        <p class="alert alert-warning mt-3 mb-0">
+          <strong>Taxa de ociosidade</strong><br>
+          A taxa é cobrada por minuto enquanto o veículo ocupa a vaga sem recarregar. Libere a vaga assim que a recarga terminar.
+        </p>
         <h3 class="mt-4 mb-3">Bebidas e lanches</h3>
         <div class="row row-cols-1 row-cols-md-3 gy-3">
           <div class="col">
@@ -232,6 +243,62 @@
           </section>
         </div>
         <a href="#precos">Ver preços da recarga</a>
+      </div>
+    </section>
+    <section id="app" class="secao secao-mobile" aria-labelledby="titulo-app">
+      <div class="container">
+        <h2 id="titulo-app">
+          <img src="./app/midia/icone-joy-energy.png" alt="" width="48" height="48">
+          Como usar o Joy Energy&nbsp;+
+        </h2>
+        <div class="instalacao">
+          <div>
+            <h3>Instalação no Android</h3>
+            <ol class="passos">
+              <li>Abra a <strong>Play Store</strong> no celular Android e pesquise por <strong>Joy Energy +</strong>.</li>
+              <li>Escolha o app com o sinal <strong>+</strong> no nome e confira se o desenvolvedor é <strong>Voltbras</strong>.</li>
+              <li>Toque em <strong>Instalar</strong> e aguarde o download terminar.</li>
+              <li>Toque em <strong>Abrir</strong>. Se esse botão já aparecer, o aplicativo está instalado.</li>
+            </ol>
+            <a class="btn baixar-app" href="https://play.google.com/store/apps/details?id=br.com.voltbras.joyenergy">Ver Joy Energy + na Play Store</a>
+          </div>
+        </div>
+        <div class="guia-recarga">
+          <div>
+            <h3>Primeiro acesso</h3>
+            <ol class="passos">
+              <li>Abra o Joy Energy + e toque em <strong>Cadastrar</strong>.</li>
+              <li>Continue com seu <strong>e-mail</strong> ou use sua <strong>conta do Google</strong>.</li>
+              <li>Nas telas que apresentam o mapa de eletropostos e o status em tempo real, toque em <strong>Pular</strong>.</li>
+              <li>Informe seu <strong>número de telefone</strong> e avance.</li>
+            </ol>
+            <h3>Primeira recarga</h3>
+            <ol class="passos">
+              <li>Toque em <strong>Iniciar recarga</strong>.</li>
+              <li>Quando o Joy Energy + pedir permissão para usar a câmera, <strong>permita o acesso</strong>.</li>
+              <li>Aponte a câmera do celular para o <strong>QR Code no carregador</strong> que você vai usar e aguarde o app ler o código.</li>
+              <li>Se o app pedir para completar o cadastro, preencha os dados que faltam e confirme.</li>
+              <li>Escolha como pagar. Você pode <strong>cadastrar um cartão</strong> ou <strong>adicionar saldo</strong> no aplicativo.</li>
+              <li>Com o cadastro completo e a forma de pagamento definida, siga as instruções do app para começar a carregar o carro.</li>
+            </ol>
+            <p>Quando aparecer <strong>Recarga em andamento</strong>, você poderá acompanhar o tempo, a energia consumida e o custo no app.</p>
+            <p class="alert alert-warning mt-3 mb-0">
+              <strong>Taxa de ociosidade</strong><br>
+              A taxa é cobrada por minuto enquanto o veículo ocupa a vaga sem recarregar. Libere a vaga assim que a recarga terminar.
+            </p>
+          </div>
+          <figure class="telas-app">
+            <a href="./app/midia/mapa.webp" aria-label="Ampliar a imagem do mapa de eletropostos">
+              <img src="./app/midia/mapa.webp" width="354" height="664" loading="lazy"
+                   alt="Mapa do Joy Energy + com os eletropostos marcados por raios coloridos.">
+            </a>
+            <a href="./app/midia/recarga.webp" aria-label="Ampliar a imagem da recarga em andamento">
+              <img src="./app/midia/recarga.webp" width="354" height="664" loading="lazy"
+                   alt="Tela de recarga em andamento com o tempo, a energia e o custo da sessão.">
+            </a>
+            <figcaption>Exemplos do mapa e da recarga em andamento publicados pela Voltbras na <a href="https://play.google.com/store/apps/details?id=br.com.voltbras.joyenergy">Play Store</a>.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
     <section id="duvidas" class="secao secao-mobile" aria-labelledby="titulo-duvidas">

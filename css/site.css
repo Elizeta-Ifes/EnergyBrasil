@@ -21,6 +21,9 @@
 .simbolo::after { transform: rotate(180deg); }
 .navbar-nav { column-gap: clamp(.5rem, 2vw - .5rem, 1.5rem); }
 .navbar-nav .nav-link { white-space: nowrap; }
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .navbar-nav { column-gap: 0; font-size: .9rem; }
+}
 .nav-link { color: var(--tinta); font-weight: 550; }
 .nav-link:hover, .nav-link:focus { color: var(--verde); text-decoration: underline; text-underline-offset: .35em; }
 .navbar-toggler { padding: .55rem; border: 0; }

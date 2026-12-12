@@ -1,0 +1,48 @@
+.tutorial .container { max-width: 72rem; }
+#titulo-app {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  margin-bottom: clamp(1.5rem, 3vw, 3rem);
+}
+#titulo-app img { border-radius: 22%; }
+.instalacao, .guia-recarga {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+.tutorial h2 { font-size: clamp(1.5rem, 2.3vw, 2rem); font-weight: 620; }
+.instalacao figure { max-width: 18rem; margin: 0 auto; text-align: center; }
+.instalacao img { max-width: 100%; height: auto; }
+.guia-recarga {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--linha);
+}
+.guia-recarga p { max-width: 55ch; margin-bottom: 0; }
+.passos { max-width: 55ch; margin: 1rem 0 1.25rem; padding-left: 1.4rem; }
+.passos + h2, .passos + h3 { margin-top: 2rem; }
+.passos li { padding-left: .4rem; margin-bottom: .75rem; }
+.passos li::marker { color: var(--verde); font-weight: 700; }
+.telas-app {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+  max-width: 26rem;
+  margin: 0 auto;
+}
+.telas-app img { display: block; width: 100%; height: auto; border-radius: .65rem; cursor: zoom-in; }
+.telas-app figcaption { grid-column: 1 / -1; font-size: .9rem; }
+.baixar-app {
+  --bs-btn-color: white;
+  --bs-btn-bg: var(--verde);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: var(--tinta);
+  padding: .75rem 1rem;
+  font-weight: 600;
+}
+@media (max-width: 767.98px) {
+  #titulo-app img { width: 2.25rem; height: 2.25rem; }
+  .instalacao, .guia-recarga { grid-template-columns: 1fr; }
+}
