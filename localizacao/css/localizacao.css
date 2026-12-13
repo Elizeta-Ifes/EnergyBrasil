@@ -15,14 +15,22 @@
 }
 .ficha-posto h2 { font-size: clamp(1.5rem, 2.1vw, 1.85rem); }
 .ficha-posto address { color: var(--texto); margin: .75rem 0 0; }
-.ficha-posto > div:last-child {
+.rotas {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: .85rem;
+  gap: .75rem;
 }
-.link-mapa { font-size: .94rem; }
-@media (max-width: 575.98px) {
-  .ficha-posto > div:last-child { width: 100%; }
-  .botao-rota { width: 100%; }
+.rota {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border: 1px solid var(--linha);
+  border-radius: .85rem;
+  background: white;
+}
+.rota:hover { border-color: var(--azul-vivo); }
+.rota img {
+  width: 3.125rem;
+  height: 3.125rem;
+  border-radius: .5rem;
 }

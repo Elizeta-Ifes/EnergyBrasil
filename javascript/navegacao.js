@@ -1,3 +1,19 @@
+// Ao abrir arquivos locais, o navegador precisa do nome do arquivo.
+if (location.protocol === "https:" || location.protocol === "http:") {
+  function removerIndex(url) {
+    url.pathname = url.pathname.replace(/\/index\.html$/, "/");
+    return url.href;
+  }
+
+  if (location.pathname.endsWith("/index.html")) {
+    history.replaceState(history.state, "", removerIndex(new URL(location.href)));
+  }
+  for (const link of document.querySelectorAll('a[href*="index.html"], link[rel="alternate"]')) {
+    const url = new URL(link.href);
+    if (url.origin === location.origin) link.href = removerIndex(url);
+  }
+}
+
 const menu = document.querySelector("#menu");
 const botaoMenu = document.querySelector(".navbar-toggler");
 const versaoMobile = document.querySelector('link[rel="alternate"][media]');
