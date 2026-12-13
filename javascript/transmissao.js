@@ -1,10 +1,9 @@
-const camera = document.querySelector(".camera");
-const youtube = document.querySelector(".transmissao a");
-
 // Os erros 101 e 150 indicam que o canal só permite assistir no YouTube.
 function verificarPermissao(evento) {
   if (evento.data !== 101 && evento.data !== 150) return;
 
+  const camera = evento.target.getIframe();
+  const youtube = camera.nextElementSibling;
   const video = new URL(youtube.href).searchParams.get("v");
   camera.hidden = true;
   youtube.classList.replace("link-externo", "previa");
@@ -17,11 +16,13 @@ const observador = new IntersectionObserver(([entrada]) => {
   if (!entrada.isIntersecting) return;
   observador.disconnect();
   window.onYouTubeIframeAPIReady = () => {
-    new YT.Player(camera, { events: { onError: verificarPermissao } });
+    for (const camera of document.querySelectorAll(".transmissao .camera")) {
+      new YT.Player(camera, { events: { onError: verificarPermissao } });
+    }
   };
   const api = document.createElement("script");
   api.src = "https://www.youtube.com/iframe_api";
   document.head.append(api);
 }, { rootMargin: "400px" });
 
-observador.observe(camera);
+observador.observe(document.querySelector(".transmissao"));
