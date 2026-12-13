@@ -9,7 +9,7 @@ summary {
   padding-block: 1.5rem;
   font: 550 clamp(1.05rem, 1.5vw, 1.25rem)/1.4 var(--titulo);
   letter-spacing: -.025em;
-  color: var(--azul);
+  color: var(--destaque);
 }
 summary::-webkit-details-marker { display: none; }
 summary::after {

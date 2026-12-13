@@ -12,30 +12,6 @@ if (location.protocol === "https:" || location.protocol === "http:") {
     const url = new URL(link.href);
     if (url.origin === location.origin) link.href = removerIndex(url);
   }
-
-  if ("serviceWorker" in navigator && !navigator.serviceWorker.controller) {
-    iniciarCache();
-  }
-}
-
-async function iniciarCache() {
-  try {
-    await navigator.serviceWorker.register(new URL("../sw.js", import.meta.url));
-    const registro = await navigator.serviceWorker.ready;
-
-    // A primeira visita aconteceu antes de o navegador ativar o service worker.
-    const pagina = performance.getEntriesByType("navigation")[0]?.name || location.href;
-    registro.active.postMessage([pagina]);
-
-    function salvarRecursos() {
-      const recursos = performance.getEntriesByType("resource").map(entrada => entrada.name);
-      registro.active.postMessage(recursos);
-    }
-    if (document.readyState === "complete") salvarRecursos();
-    else window.addEventListener("load", salvarRecursos, { once: true });
-  } catch (erro) {
-    console.warn("Cache local indisponível.", erro);
-  }
 }
 
 const menu = document.querySelector("#menu");

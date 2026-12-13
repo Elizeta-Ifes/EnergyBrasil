@@ -19,7 +19,7 @@
 .tarifas caption {
   caption-side: top;
   padding: 0 0 .85rem;
-  color: var(--azul);
+  color: var(--destaque);
   font-family: var(--titulo);
   font-size: clamp(1rem, 1.7vw, 1.25rem);
   font-weight: 600;
@@ -34,14 +34,14 @@
 
 .tarifas th { font-weight: 600; }
 .tarifas th:first-child { text-align: left; }
-.tarifas thead th { background: var(--azul); color: white; }
+.tarifas thead th { background: var(--painel-azul); color: white; }
 .tarifas thead th:first-child { border-radius: .8rem 0 0; }
 .tarifas thead th:last-child { border-radius: 0 .8rem 0 0; }
 .tarifas tbody :is(th, td) { border-bottom: 1px solid var(--linha); }
-.tarifas tbody th { color: var(--azul); }
+.tarifas tbody th { color: var(--destaque); }
 .tarifas td { white-space: nowrap; font-weight: 500; }
 
-.precos .col p { color: var(--azul); line-height: 1.35; }
+.precos .col p { color: var(--destaque); line-height: 1.35; }
 .precos ul { padding-left: 1.2rem; }
 
 @media (hover: hover) {

@@ -51,14 +51,14 @@
   align-items: center;
   gap: 1rem;
   padding: .6rem .8rem;
-  color: var(--azul);
+  color: var(--destaque);
   text-align: center;
   text-decoration: none;
 }
 .atalhos a + a { border-left: 1px solid var(--linha); }
 .atalhos svg, .icone-secao {
   flex: none;
-  stroke: var(--azul);
+  stroke: var(--destaque);
   stroke-linecap: round;
   stroke-linejoin: round;
 }
