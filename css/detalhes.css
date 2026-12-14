@@ -6,6 +6,7 @@ summary {
   align-items: center;
   gap: 1rem;
   list-style: none;
+  cursor: pointer;
   padding-block: 1.5rem;
   font: 550 clamp(1.05rem, 1.5vw, 1.25rem)/1.4 var(--titulo);
   letter-spacing: -.025em;
@@ -23,4 +24,17 @@ summary::after {
 }
 details[open] summary::after { background-size: 100% 2px, 0 0; }
 summary:hover { color: var(--azul-vivo); }
-details p { max-width: 55ch; margin: -.25rem 2rem 1.5rem 0; color: var(--texto); font-size: 1.08rem; }
+details p, details ul {
+  max-width: 55ch;
+  margin: 0 2rem .85rem 0;
+  color: var(--texto);
+  font-size: 1.08rem;
+}
+details > :last-child { margin-bottom: 1.5rem; }
+details strong { color: var(--tinta); }
+
+@media (max-width: 767.98px) {
+  summary { padding-block: 1rem; }
+  details p, details ul { margin-right: 0; font-size: 1rem; }
+  details > :last-child { margin-bottom: 1rem; }
+}

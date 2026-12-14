@@ -42,7 +42,7 @@
 }
 .atalhos {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   padding-block: clamp(2rem, min(3.65vw, 6vh), 4rem);
 }
 .atalhos a {
@@ -89,8 +89,9 @@
   .atalhos small { font-size: .9rem; }
 }
 @media (min-width: 768px) and (max-width: 991.98px) {
-  .atalhos { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 2rem; }
-  .atalhos a:nth-child(4) { border-left: 0; }
+  .atalhos { grid-template-columns: repeat(8, minmax(0, 1fr)); row-gap: 2rem; }
+  .atalhos a { grid-column: span 2; }
+  .atalhos a:nth-child(5) { grid-column: 2 / span 2; border-left: 0; }
 }
 @media (min-width: 768px) {
   .secao-mobile { display: none; }
@@ -123,6 +124,4 @@
   .icone-secao { width: 1.1em; height: 1.1em; }
   .servicos { display: grid; gap: 1.5rem; margin-block: 1.5rem; }
   .servicos ul { padding-left: 1.2rem; margin-bottom: 0; }
-  #duvidas h3 { margin-top: 1.5rem; line-height: 1.35; }
-  #duvidas p:last-child { margin-bottom: 0; }
 }

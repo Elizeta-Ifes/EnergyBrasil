@@ -16,6 +16,8 @@
   <link rel="stylesheet" href="./precos/css/precos.css" media="(max-width: 767.98px)">
   <link rel="stylesheet" href="./ao-vivo/css/ao-vivo.css" media="(max-width: 767.98px)">
   <link rel="stylesheet" href="./app/css/app.css" media="(max-width: 767.98px)">
+  <link rel="stylesheet" href="./css/detalhes.css" media="(max-width: 767.98px)">
+  <link rel="stylesheet" href="./regras/css/regras.css" media="(max-width: 767.98px)">
   <link rel="stylesheet" href="./css/inicio.css">
   <script defer src="./javascript/bootstrap.min.js"></script>
   <script type="module" src="./javascript/navegacao.js"></script>
@@ -45,6 +47,10 @@
         <rect x="5" y="2" width="14" height="20" rx="2.5"/>
         <path d="M11 18.5h2"/><path class="detalhe" d="M12 6v8m-3-3 3 3 3-3"/>
       </symbol>
+      <symbol id="icone-regras" viewBox="0 0 24 24">
+        <path d="M5 18 10.4 3a1.7 1.7 0 0 1 3.2 0L19 18M4 18h16a2 2 0 0 1 2 2v1H2v-1a2 2 0 0 1 2-2Z"/>
+        <path class="detalhe" d="M9 8h6m-8 5h10"/>
+      </symbol>
       <symbol id="icone-duvidas" viewBox="0 0 24 24">
         <path d="M21.5 11.5A9.5 9.5 0 0 1 8 20L3 21.5l1.4-5A9.5 9.5 0 1 1 21.5 11.5Z"/>
         <path class="detalhe" d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-.9.7-1.7 1.1-1.7 2.4m0 2.8h.01"/>
@@ -69,6 +75,7 @@
             <li class="nav-item"><a class="nav-link" href="./precos/index.html">Preços</a></li>
             <li class="nav-item"><a class="nav-link" href="./localizacao/index.html">Localização</a></li>
             <li class="nav-item"><a class="nav-link" href="./ao-vivo/index.html">Ao vivo</a></li>
+            <li class="nav-item"><a class="nav-link" href="./regras/index.html">Regras</a></li>
             <li class="nav-item"><a class="nav-link" href="./duvidas/index.html">Dúvidas</a></li>
           </ul>
         </div>
@@ -121,6 +128,10 @@
       <a href="./app/index.html" data-secao="app">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-app"/></svg>
         <span><strong>Joy Energy +</strong><small>Instalação e primeira recarga</small></span>
+      </a>
+      <a href="./regras/index.html" data-secao="regras">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-regras"/></svg>
+        <span><strong>Regras</strong><small>Filas de recarga e uso dos cones</small></span>
       </a>
       <a href="./duvidas/index.html" data-secao="duvidas">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-duvidas"/></svg>
@@ -357,16 +368,65 @@
         </div>
       </div>
     </section>
+    <section id="regras" class="secao secao-mobile" aria-labelledby="titulo-regras">
+      <div class="container">
+        <h2 id="titulo-regras">
+          <svg class="icone-secao" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-regras"></use></svg>
+          Regras das filas de recarga
+        </h2>
+        <details>
+          <summary>Qual cone devo pegar?</summary>
+          <ul class="cones">
+            <li class="cone-azul"><strong>Cone azul</strong> – 60&nbsp;kW</li>
+            <li class="cone-verde"><strong>Cone verde</strong> – 160&nbsp;kW</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Posso entrar em duas filas?</summary>
+          <p>Sim. Pegue <strong>os dois cones</strong> e use o carregador que ficar livre primeiro, respeitando a sua vez em cada fila.</p>
+          <p>Se preferir um carregador específico, pegue <strong>apenas o cone dele</strong>, mesmo que outros motoristas estejam com os dois.</p>
+        </details>
+        <details>
+          <summary>Quando devo liberar os cones?</summary>
+          <p><strong>Assim que iniciar a recarga</strong>, libere todos os cones que pegou, inclusive o da outra fila.</p>
+        </details>
+        <details>
+          <summary>Posso guardar lugar para alguém?</summary>
+          <p><strong>Não.</strong> É proibido pegar cones ou reservar lugar na fila para outros motoristas.</p>
+        </details>
+      </div>
+    </section>
     <section id="duvidas" class="secao secao-mobile" aria-labelledby="titulo-duvidas">
       <div class="container">
         <h2 id="titulo-duvidas">
           <svg class="icone-secao" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#11705d" stroke-width="1.6" aria-hidden="true"><use href="#icone-duvidas"></use></svg>
           Dúvidas frequentes
         </h2>
-        <h3>Onde encontro o endereço?</h3>
-        <p>O posto fica na BR-101, km 264, em Colina de Laranjeiras, Serra. Veja o mapa em <a href="#localizacao">Localização</a>.</p>
-        <h3>Como traço uma rota até lá?</h3>
-        <p>Em <a href="#localizacao">Localização</a>, escolha o ícone do Google Maps ou do Waze para abrir a rota até o posto.</p>
+        <details><summary>Como entro no posto?</summary>
+          <p>O acesso ao posto é controlado. Na <strong>primeira visita</strong>, aguarde na entrada. Alguém da equipe vai receber você e cadastrar seu acesso por reconhecimento facial.</p>
+          <p>Nas próximas visitas, você poderá entrar usando o reconhecimento facial.</p>
+        </details>
+        <details><summary>Onde encontro o endereço?</summary>
+          <p>O posto fica na BR-101, km 264, em Colina de Laranjeiras, Serra. Veja o mapa em <a href="#localizacao">Localização</a>.</p>
+        </details>
+        <details><summary>Como traço uma rota até lá?</summary>
+          <p>Em <a href="#localizacao">Localização</a>, escolha o ícone do Google Maps ou do Waze para abrir a rota até o posto.</p>
+        </details>
+        <details><summary>Por que meu carro não atinge a potência máxima do carregador?</summary>
+          <p>O próprio carro limita a potência que recebe. Se ele aceita até 60&nbsp;kW, por exemplo, esse será o limite mesmo em um carregador de 160&nbsp;kW.</p>
+          <p>A temperatura da bateria também influencia a potência, que costuma diminuir à medida que a bateria se aproxima de 100%.</p>
+          <p>Quando <strong>dois carros usam o mesmo carregador</strong> ao mesmo tempo, o equipamento pode distribuir a potência entre eles. Seu carro pode receber um pouco menos de potência, sem que a divisão seja necessariamente meio a meio.</p>
+        </details>
+        <details><summary>Como calcular quanto vou gastar em uma recarga?</summary>
+          <p>Multiplique a energia em kWh pela tarifa por kWh. Por exemplo, se a tarifa for R$&nbsp;1,85 e você consumir 20&nbsp;kWh, a recarga custará <strong>R$&nbsp;37,00</strong>.</p>
+          <p>Consulte a <a href="#precos">tabela de preços</a> para conferir a tarifa do horário e do carregador escolhido. A taxa de ociosidade, quando aplicável, é cobrada à parte.</p>
+        </details>
+        <details><summary>Posso utilizar a sala de espera durante a recarga?</summary>
+          <p>Sim. Enquanto seu carro recarrega, você pode usar a sala de espera, que tem ar-condicionado, televisão e tomada para seus aparelhos.</p>
+        </details>
+        <details><summary>Há banheiros disponíveis?</summary>
+          <p>Sim. Há dois banheiros no posto. Um deles é exclusivo para banho de ducha.</p>
+        </details>
       </div>
     </section>
   </main>

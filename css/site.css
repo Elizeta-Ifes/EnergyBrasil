@@ -111,7 +111,7 @@ header { position: relative; z-index: 2; background: var(--bs-body-bg); box-shad
 .nav-link[aria-current]::after {
   content: "";
   position: absolute;
-  inset: auto .35rem .18rem;
+  inset: auto var(--bs-navbar-nav-link-padding-x) .18rem;
   height: 3px;
   border-radius: 3px;
   background: var(--laranja-escuro);
@@ -239,7 +239,8 @@ footer a { display: inline-flex; align-items: center; gap: .65rem; font-weight: 
 .voltar:not([href="#topo"])::after { transform: rotate(-135deg); }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
-  .navbar .container { --bs-gutter-x: 3rem; }
+  .navbar { --bs-navbar-nav-link-padding-x: .25rem; }
+  .navbar .container { --bs-gutter-x: 2rem; }
   .navbar-nav { column-gap: 1vw; }
   .app-menu { padding-inline: .95rem; gap: .3rem; }
 }
